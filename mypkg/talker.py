@@ -17,3 +17,7 @@ def cb():
 def main():
     node.create_timer(0.5, cb)
     rclpy.spin(node)
+<<<<<<< HEAD
+=======
+
+>>>>>>> 68499a0 (Initial commit)
